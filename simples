@@ -1,0 +1,5 @@
+#!/bin/bash
+
+###Primeiro Script
+
+echo "Ola amigos"
